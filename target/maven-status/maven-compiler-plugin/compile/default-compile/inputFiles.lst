@@ -1,0 +1,10 @@
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/enums/TipoArticulo.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/events/ArticuloActualizadoEvent.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/exceptions/DomainException.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/factory/ArticuloFactory.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/model/Articulo.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/model/Autor.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/services/ArticuloService.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/valueobjects/AnioPublicacion.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/valueobjects/Email.java
+/Users/usuario1/NetBeansProjects/SistemaBibliografico2/src/main/java/co/edu/udec/sistemabibliografico/domain/valueobjects/Titulo.java

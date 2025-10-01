@@ -1,0 +1,10 @@
+co/edu/udec/sistemabibliografico/domain/exceptions/DomainException.class
+co/edu/udec/sistemabibliografico/domain/valueobjects/Titulo.class
+co/edu/udec/sistemabibliografico/domain/factory/ArticuloFactory.class
+co/edu/udec/sistemabibliografico/domain/model/Autor.class
+co/edu/udec/sistemabibliografico/domain/model/Articulo.class
+co/edu/udec/sistemabibliografico/domain/events/ArticuloActualizadoEvent.class
+co/edu/udec/sistemabibliografico/domain/enums/TipoArticulo.class
+co/edu/udec/sistemabibliografico/domain/valueobjects/Email.class
+co/edu/udec/sistemabibliografico/domain/valueobjects/AnioPublicacion.class
+co/edu/udec/sistemabibliografico/domain/services/ArticuloService.class
